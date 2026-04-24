@@ -1,0 +1,19 @@
+{
+  "name": "receipt-reader",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Receipt AI analysis and expense matching MVP scaffold",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace @receipt-reader/api\" \"npm run dev --workspace @receipt-reader/web\"",
+    "dev:api": "npm run dev --workspace @receipt-reader/api",
+    "dev:web": "npm run dev --workspace @receipt-reader/web",
+    "build": "npm run build --workspace @receipt-reader/web",
+    "start": "npm run start --workspace @receipt-reader/api"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
